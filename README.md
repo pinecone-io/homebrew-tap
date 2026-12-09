@@ -27,3 +27,11 @@ brew tap pinecone-io/tap
 ```sh
 brew install --cask pinecone-io/tap/pinecone
 ```
+
+### Install pg_pinecone (Pinecone for Postgres)
+
+```sh
+brew install pinecone-io/tap/pgpinecone
+```
+
+Builds from source for Homebrew's `postgresql@18` and installs `pgvector` alongside it.
