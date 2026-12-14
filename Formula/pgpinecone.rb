@@ -1,8 +1,8 @@
 class Pgpinecone < Formula
   desc "Pinecone for Postgres: pgvector SQL backed by Pinecone's vector engine"
   homepage "https://github.com/pinecone-io/pg_pinecone"
-  url "https://github.com/pinecone-io/pg_pinecone/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "1d2ad5e77c638f8a3bc0d10590022f080b4d3be09971f1c457c27baa5e5686a8"
+  url "https://github.com/pinecone-io/pg_pinecone/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "c5ecadd09cf9578f9d4f8e55267b690d7891176cb5a48848b7441ba7fec17fae"
   license "Apache-2.0"
 
   depends_on "postgresql@18" => [:build, :test]
