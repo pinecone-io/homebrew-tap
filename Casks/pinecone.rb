@@ -14,21 +14,20 @@ cask "pinecone" do
     end
   end
 
-  version "1.0.1"
+  version "1.1.0"
 
   on_macos do
-    sha256 "bc9e396d75bd1a1f84276237cb2626dafbba1b5546314618d0f882f6932ebf76"
+    sha256 "39847125617cd9b422c61c97492cc0289a1ee00dbb16c9b741aa2c82e0c4da02"
     url "https://github.com/pinecone-io/cli/releases/download/v#{version}/pc_Darwin_all.tar.gz"
   end
-
   on_linux do
-    on_intel do
-      sha256 "1ff43a4347cabc4d555314303b5192dc139cfce48dc3fc2e842d6c848ae3c564"
-      url "https://github.com/pinecone-io/cli/releases/download/v#{version}/pc_Linux_x86_64.tar.gz"
-    end
     on_arm do
-      sha256 "d9163c5bc551f4591cd912b7f2629478fdae432fff1c5edc2b9d2980cc880d12"
+      sha256 "ddb9a8acf8a63394b73ac37f2ce7c401e7d9f83f7f9d8acc895ff4d3e91c91cf"
       url "https://github.com/pinecone-io/cli/releases/download/v#{version}/pc_Linux_arm64.tar.gz"
+    end
+    on_intel do
+      sha256 "73688f54ed56ea204ee5152c0cfb4247171b7bc06687bcbdfa98d5f9165f1ad0"
+      url "https://github.com/pinecone-io/cli/releases/download/v#{version}/pc_Linux_x86_64.tar.gz"
     end
   end
 
@@ -200,6 +199,5 @@ cask "pinecone" do
   manpage "man/man1/pinecone-whoami.1"
   manpage "man/man1/pinecone.1"
 
-  # No zap stanza required
-
+  zap :not_required
 end
