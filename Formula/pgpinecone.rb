@@ -1,8 +1,8 @@
 class Pgpinecone < Formula
   desc "Pinecone for Postgres: pgvector SQL backed by Pinecone's vector engine"
   homepage "https://github.com/pinecone-io/pg_pinecone"
-  url "https://github.com/pinecone-io/pg_pinecone/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "c5ecadd09cf9578f9d4f8e55267b690d7891176cb5a48848b7441ba7fec17fae"
+  url "https://github.com/pinecone-io/pg_pinecone/archive/refs/tags/v0.16.0.tar.gz"
+  sha256 "8b7e12740e3f19a4ca0b1b5a86dc9347882f763f47370c69fd784c7240cf1569"
   license "Apache-2.0"
 
   depends_on "postgresql@18" => [:build, :test]
@@ -17,8 +17,8 @@ class Pgpinecone < Formula
 
   # cargo-pgrx must match the pgrx crate version exactly.
   resource "cargo-pgrx" do
-    url "https://github.com/pgcentralfoundation/pgrx/archive/refs/tags/v0.19.2.tar.gz"
-    sha256 "5d36b7d92f334550ff35a732493889fa746456467187246fff266319b2c55c6d"
+    url "https://github.com/pgcentralfoundation/pgrx/archive/refs/tags/v0.20.1.tar.gz"
+    sha256 "3ccc7efc9a9964723fb90694f7e02b78168ff1f912bc37c4623e155c3f0e9fa3"
   end
 
   deny_network_access! :build
